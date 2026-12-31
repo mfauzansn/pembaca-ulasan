@@ -18,6 +18,8 @@ komentar media sosial.
 
 `tes_asisten.py` menulis `LULUS` atau `BELUM` untuk tujuh syarat, tanpa API key. Di awal dua yang lulus.
 
+Tab **Actions** menjalankan tes yang sama tiap kali kamu push. Tandanya merah sampai semua tes lulus, dan itu wajar selama tahapnya belum selesai.
+
 ## Tahapnya
 
 | Tahap | Yang jadi | Tes yang jadi LULUS |
